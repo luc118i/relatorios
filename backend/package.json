@@ -1,0 +1,25 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "description": "",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "docxtemplater": "^3.66.2",
+    "dotenv": "^17.2.2",
+    "express": "^4.21.2",
+    "mammoth": "^1.10.0",
+    "morgan": "^1.10.1",
+    "multer": "^2.0.2",
+    "pizzip": "^3.2.0",
+    "puppeteer": "^24.20.0",
+    "sqlite3": "^5.1.7"
+  }
+}
